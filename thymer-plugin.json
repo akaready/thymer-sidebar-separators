@@ -1,0 +1,14 @@
+{
+	"id": "akaready.sidebar-separators",
+	"name": "Sidebar Separators",
+	"author": "@akaready",
+	"version": "2.1.11",
+	"type": "global",
+	"description": "Adds movable theme-colored separators to Thymer's collections list.",
+	"homepage": "https://github.com/akaready/thymer-sidebar-separators",
+	"screenshot": "sidebar-separators.png",
+	"files": {
+		"config": "plugin.json",
+		"js": "plugin.js"
+	}
+}
